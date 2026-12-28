@@ -39,7 +39,7 @@ The network contains the following major components:
 
 ### Network Architecture
 
-![Network Topology](Screenshots/01-Network-Topology.png)
+![Network Topology](screenshots/01-Network-Topology.png)
 
 ## VLAN and IP Addressing Plan
 
